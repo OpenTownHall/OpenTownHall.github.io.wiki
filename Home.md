@@ -51,11 +51,7 @@
 - 2FA
 - groups can be completely open (public), or visible only to group members
 
-## Verification of Citizens
+## [[User Roles and Permissions]]
 
-- send a postcard to residents with an activation code
-- ask for information
-  - library card code
-  - student email / student ID number
-  - driver's license? photo of?
-  - utility bill??
+## [[Verification of Citizens]]
+
