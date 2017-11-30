@@ -46,6 +46,10 @@
     - not helpful
     - spamming
     - bad voting ("downvoting" quality only because of disagreement)
+- idea: users cannot be fully banned, only given low scores
+    - this automatically starts their comments scores off low
+    - low scores result from "downvoting" by members over time, or moderators voting to lower a user's score all at once
+    - prevents censorship??
 
 ## COMMENT METRICS:
 - "I agree" - agreement
